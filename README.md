@@ -9,6 +9,8 @@ Turn a device's status into a three-part tune. The same notes that say “all go
 
 Click **Enable sound**, then **Rehearse a failure**. The rehearsal injects a real 360 ms software delay into the Melody route and returns an HTTP 503 from Bass for 15 seconds. All three HTTP checks run against an internal loopback server with no remote targets. There is no microphone, authentication, dependency on an LLM, or collection of personal data. Sound is always opt-in.
 
+[Watch the 66-second Linux preview](https://github.com/Marxist-Leninist/packet-choir/releases/tag/v0.1.0-preview).
+
 ## Local run and tests
 
 ```sh
