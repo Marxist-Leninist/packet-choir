@@ -1,0 +1,7 @@
+board: x86
+format: iso
+compose: docker-compose.yml
+telemetry: off
+install:
+  requireDiskEncryption: false
+  requireTPM: false

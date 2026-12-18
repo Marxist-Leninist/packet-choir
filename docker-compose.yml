@@ -1,0 +1,10 @@
+services:
+  choir:
+    image: ghcr.io/marxist-leninist/packet-choir:0.1.0
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz',timeout=1).close()"]
+      interval: 10s
+      timeout: 2s
+      retries: 3
